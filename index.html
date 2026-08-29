@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jogo - Salve o Visão</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Agbalumo&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap"
+        rel="stylesheet">
+</head>
+    <body>
+        <div class="container">
+            <br>
+            <h1 class="mb-3">Salve o Visão</h1>
+            <p class="text-muted bg-light">
+                Use as setas do teclado
+                (<strong>&larr; &uarr; &rarr; &darr;</strong>)
+                para levar a Wanda até o Visão,
+                sem que a Agatha a transforme em pó.
+            </p>
+            <br>
+            <hr>
+            <div id="gameArea" class="game-area">
+                <p id="counstep">0</p>
+                <div id="player">
+                    <img src="imgs/wanda.png" alt="Wanda">
+                </div>
+                <div id="obstacle">
+                    <img src="imgs/agatha.png" alt="Agatha">
+                </div>
+                <div id="chegada">
+                    <img src="imgs/visao.png" alt="Visão">
+                </div>
+
+                <div id="gameOver">
+                    GAME OVER
+                    <span> Agatha te pegou! </span>
+
+                </div>
+
+                <div id="vitoria">
+
+                    <div class="coracoes">
+                        ❤️ 💕 ❤️ 💕 ❤️
+                    </div>
+
+                    <h2> VOCÊ SALVOU O VISÃO!</h2>
+
+                    <p> Wanda e Visão estão juntos novamente! </p>
+                    <div class="coracoes">
+                        💕 ❤️ 💕 ❤️ 💕
+                    </div>
+                </div>
+            </div>
+
+
+            <div id="statusColisao" class="alert alert-secondary mt-3 text-center fw-bold">
+
+                Corre Wanda, salve o Visão!
+
+            </div>
+
+        </div>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+        <script src="app.js"></script>
+
+    </body>
+</html>
